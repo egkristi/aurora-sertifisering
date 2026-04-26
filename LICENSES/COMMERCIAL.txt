@@ -1,0 +1,44 @@
+Aurora Sertifisering Commercial License
+
+Copyright (c) 2026 Erling Kristiansen. All rights reserved.
+
+This Commercial License Agreement ("Agreement") governs the use of Aurora Sertifisering
+("Software") for commercial purposes beyond the terms of the GNU Affero General
+Public License v3.0 ("AGPLv3").
+
+--- WHO NEEDS A COMMERCIAL LICENSE ---
+
+You need a commercial license if you:
+
+1. Use Aurora Sertifisering in a commercial product or service with >50 users
+   AND annual revenue exceeding USD 5,000,000, OR
+
+2. Distribute Aurora Sertifisering as part of a commercial product without releasing your
+   product's source code under AGPLv3, OR
+
+3. Offer Aurora Sertifisering as a hosted/managed service (SaaS) to third parties without
+   releasing all modifications under AGPLv3.
+
+--- WHO DOES NOT NEED A COMMERCIAL LICENSE ---
+
+You do NOT need a commercial license if you:
+
+- Use Aurora Sertifisering for personal, educational, or research purposes
+- Use Aurora Sertifisering in an open source project licensed under AGPLv3-compatible terms
+- Use Aurora Sertifisering commercially within the free tier thresholds
+- Contribute to Aurora Sertifisering under the AGPLv3
+
+--- HOW TO OBTAIN A COMMERCIAL LICENSE ---
+
+Contact: erling@rognsund.no (or via https://github.com/egkristi/aurora-sertifisering)
+
+Commercial licenses are available per organization. Pricing available on request.
+
+--- DISCLAIMER ---
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+THE AUTHORS SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY.
+
+---
+
+Version 1.0 — April 2026
